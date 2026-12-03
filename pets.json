@@ -1,0 +1,7 @@
+{
+  "pets": [
+    { "name": "Miku", "file": "Miku1.png", "arms": "slim" },
+    { "name": "Miku 2", "file": "Miku2.png", "arms": "slim" },
+    { "name": "Miku 3", "file": "Miku3.png", "arms": "slim" }
+  ]
+}
