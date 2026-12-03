@@ -1,0 +1,135 @@
+{
+ "capes": [
+  {
+   "id": "ocean",
+   "name": "Ocean Waves",
+   "group": "zenith"
+  },
+  {
+   "id": "aurora",
+   "name": "Aurora",
+   "group": "zenith"
+  },
+  {
+   "id": "lava",
+   "name": "Lava",
+   "group": "zenith"
+  },
+  {
+   "id": "prism",
+   "name": "Prism",
+   "group": "zenith"
+  },
+  {
+   "id": "galaxy",
+   "name": "Galaxy",
+   "group": "zenith"
+  },
+  {
+   "id": "sakura",
+   "name": "Sakura",
+   "group": "zenith"
+  },
+  {
+   "id": "ember",
+   "name": "Ember",
+   "group": "zenith"
+  },
+  {
+   "id": "matrix",
+   "name": "Matrix",
+   "group": "zenith"
+  },
+  {
+   "id": "armor",
+   "name": "Armour match",
+   "group": "zenith"
+  },
+  {
+   "id": "armorfull",
+   "name": "Armour set",
+   "group": "zenith"
+  },
+  {
+   "id": "castorice",
+   "name": "Castorice",
+   "group": "special",
+   "file": "castorice.zcape",
+   "blurb": "Classic and Long flowing"
+  },
+  {
+   "id": "ahri_1",
+   "name": "Ahri 1",
+   "group": "special",
+   "file": "ahri_1.zcape",
+   "blurb": "Classic and Long flowing"
+  },
+  {
+   "id": "ahri_1_upright",
+   "name": "Ahri 1",
+   "group": "special",
+   "file": "ahri_1_upright.zcape",
+   "blurb": "Classic and Long flowing",
+   "variantOf": "ahri_1",
+   "variantLabel": "Upright"
+  },
+  {
+   "id": "akali_1",
+   "name": "Akali 1",
+   "group": "special",
+   "file": "akali_1.zcape",
+   "blurb": "Classic and Long flowing"
+  },
+  {
+   "id": "akali_1_upright",
+   "name": "Akali 1",
+   "group": "special",
+   "file": "akali_1_upright.zcape",
+   "blurb": "Classic and Long flowing",
+   "variantOf": "akali_1",
+   "variantLabel": "Upright"
+  },
+  {
+   "id": "alya_1",
+   "name": "Alya 1",
+   "group": "special",
+   "file": "alya_1.zcape",
+   "blurb": "Classic and Long flowing"
+  },
+  {
+   "id": "crimson_slash",
+   "name": "Crimson Slash",
+   "group": "special",
+   "file": "crimson_slash.zcape",
+   "blurb": "Classic and Long flowing"
+  },
+  {
+   "id": "kanji",
+   "name": "Kanji",
+   "group": "special",
+   "file": "kanji.zcape",
+   "blurb": "Classic and Long flowing"
+  },
+  {
+   "id": "marin_1",
+   "name": "Marin 1",
+   "group": "special",
+   "file": "marin_1.zcape",
+   "blurb": "Classic and Long flowing"
+  },
+  {
+   "id": "marin_2",
+   "name": "Marin 2",
+   "group": "special",
+   "file": "marin_2.zcape",
+   "blurb": "Classic and Long flowing"
+  },
+  {
+   "id": "purple_slash",
+   "name": "Purple Slash",
+   "group": "special",
+   "file": "purple_slash.zcape",
+   "blurb": "Classic and Long flowing"
+  }
+ ]
+}
