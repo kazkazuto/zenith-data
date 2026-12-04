@@ -2,6 +2,13 @@
   "pets": [
     { "name": "Miku", "file": "Miku1.png", "arms": "slim" },
     { "name": "Miku 2", "file": "Miku2.png", "arms": "slim" },
-    { "name": "Miku 3", "file": "Miku3.png", "arms": "slim" }
+    { "name": "Miku 3", "file": "Miku3.png", "arms": "slim" },
+    { "name": "Pet 4", "file": "Pet4.png", "arms": "slim" },
+    { "name": "Pet 5", "file": "Pet5.png", "arms": "slim" },
+    { "name": "Pet 6", "file": "Pet6.png", "arms": "slim" },
+    { "name": "Pet 7", "file": "Pet7.png", "arms": "slim" },
+    { "name": "Pet 8", "file": "Pet8.png", "arms": "slim" },
+    { "name": "Pet 9", "file": "Pet9.png", "arms": "slim" },
+    { "name": "Pet 10", "file": "Pet10.png", "arms": "slim" }
   ]
 }
