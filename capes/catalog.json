@@ -54,21 +54,21 @@
    "id": "castorice",
    "name": "Castorice",
    "group": "special",
-   "file": "castorice.zcape",
+   "file": "castorice_v2.zcape",
    "blurb": "Classic and Long flowing"
   },
   {
    "id": "ahri_1",
    "name": "Ahri 1",
    "group": "special",
-   "file": "ahri_1.zcape",
+   "file": "ahri_1_v2.zcape",
    "blurb": "Classic and Long flowing"
   },
   {
    "id": "ahri_1_upright",
    "name": "Ahri 1",
    "group": "special",
-   "file": "ahri_1_upright.zcape",
+   "file": "ahri_1_upright_v2.zcape",
    "blurb": "Classic and Long flowing",
    "variantOf": "ahri_1",
    "variantLabel": "Upright"
@@ -77,14 +77,14 @@
    "id": "akali_1",
    "name": "Akali 1",
    "group": "special",
-   "file": "akali_1.zcape",
+   "file": "akali_1_v2.zcape",
    "blurb": "Classic and Long flowing"
   },
   {
    "id": "akali_1_upright",
    "name": "Akali 1",
    "group": "special",
-   "file": "akali_1_upright.zcape",
+   "file": "akali_1_upright_v2.zcape",
    "blurb": "Classic and Long flowing",
    "variantOf": "akali_1",
    "variantLabel": "Upright"
@@ -93,7 +93,7 @@
    "id": "alya_1",
    "name": "Alya 1",
    "group": "special",
-   "file": "alya_1.zcape",
+   "file": "alya_1_v2.zcape",
    "blurb": "Classic and Long flowing"
   },
   {
@@ -114,21 +114,21 @@
    "id": "marin_1",
    "name": "Marin 1",
    "group": "special",
-   "file": "marin_1.zcape",
+   "file": "marin_1_v2.zcape",
    "blurb": "Classic and Long flowing"
   },
   {
    "id": "marin_2",
    "name": "Marin 2",
    "group": "special",
-   "file": "marin_2.zcape",
+   "file": "marin_2_v2.zcape",
    "blurb": "Classic and Long flowing"
   },
   {
    "id": "purple_slash",
    "name": "Purple Slash",
    "group": "special",
-   "file": "purple_slash.zcape",
+   "file": "purple_slash_v2.zcape",
    "blurb": "Classic and Long flowing"
   }
  ]
