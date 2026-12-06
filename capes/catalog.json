@@ -54,22 +54,51 @@
    "id": "castorice",
    "name": "Castorice",
    "group": "special",
-   "file": "castorice_v2.zcape",
-   "blurb": "Classic and Long flowing"
+   "file": "castorice_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantLabel": "Blurred"
+  },
+  {
+   "id": "castorice_zoomed",
+   "name": "Castorice",
+   "group": "special",
+   "file": "castorice_zoomed_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "castorice",
+   "variantLabel": "Zoomed"
+  },
+  {
+   "id": "castorice_upright",
+   "name": "Castorice",
+   "group": "special",
+   "file": "castorice_upright_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "castorice",
+   "variantLabel": "Upright"
   },
   {
    "id": "ahri_1",
    "name": "Ahri 1",
    "group": "special",
-   "file": "ahri_1_v2.zcape",
-   "blurb": "Classic and Long flowing"
+   "file": "ahri_1_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantLabel": "Blurred"
+  },
+  {
+   "id": "ahri_1_zoomed",
+   "name": "Ahri 1",
+   "group": "special",
+   "file": "ahri_1_zoomed_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "ahri_1",
+   "variantLabel": "Zoomed"
   },
   {
    "id": "ahri_1_upright",
    "name": "Ahri 1",
    "group": "special",
-   "file": "ahri_1_upright_v2.zcape",
-   "blurb": "Classic and Long flowing",
+   "file": "ahri_1_upright_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
    "variantOf": "ahri_1",
    "variantLabel": "Upright"
   },
@@ -77,15 +106,25 @@
    "id": "akali_1",
    "name": "Akali 1",
    "group": "special",
-   "file": "akali_1_v2.zcape",
-   "blurb": "Classic and Long flowing"
+   "file": "akali_1_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantLabel": "Blurred"
+  },
+  {
+   "id": "akali_1_zoomed",
+   "name": "Akali 1",
+   "group": "special",
+   "file": "akali_1_zoomed_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "akali_1",
+   "variantLabel": "Zoomed"
   },
   {
    "id": "akali_1_upright",
    "name": "Akali 1",
    "group": "special",
-   "file": "akali_1_upright_v2.zcape",
-   "blurb": "Classic and Long flowing",
+   "file": "akali_1_upright_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
    "variantOf": "akali_1",
    "variantLabel": "Upright"
   },
@@ -93,43 +132,157 @@
    "id": "alya_1",
    "name": "Alya 1",
    "group": "special",
-   "file": "alya_1_v2.zcape",
-   "blurb": "Classic and Long flowing"
+   "file": "alya_1_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantLabel": "Blurred"
+  },
+  {
+   "id": "alya_1_zoomed",
+   "name": "Alya 1",
+   "group": "special",
+   "file": "alya_1_zoomed_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "alya_1",
+   "variantLabel": "Zoomed"
+  },
+  {
+   "id": "alya_1_upright",
+   "name": "Alya 1",
+   "group": "special",
+   "file": "alya_1_upright_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "alya_1",
+   "variantLabel": "Upright"
   },
   {
    "id": "crimson_slash",
    "name": "Crimson Slash",
    "group": "special",
-   "file": "crimson_slash.zcape",
-   "blurb": "Classic and Long flowing"
+   "file": "crimson_slash_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantLabel": "Blurred"
+  },
+  {
+   "id": "crimson_slash_zoomed",
+   "name": "Crimson Slash",
+   "group": "special",
+   "file": "crimson_slash_zoomed_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "crimson_slash",
+   "variantLabel": "Zoomed"
+  },
+  {
+   "id": "crimson_slash_upright",
+   "name": "Crimson Slash",
+   "group": "special",
+   "file": "crimson_slash_upright_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "crimson_slash",
+   "variantLabel": "Upright"
   },
   {
    "id": "kanji",
    "name": "Kanji",
    "group": "special",
-   "file": "kanji.zcape",
-   "blurb": "Classic and Long flowing"
+   "file": "kanji_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantLabel": "Blurred"
+  },
+  {
+   "id": "kanji_zoomed",
+   "name": "Kanji",
+   "group": "special",
+   "file": "kanji_zoomed_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "kanji",
+   "variantLabel": "Zoomed"
+  },
+  {
+   "id": "kanji_upright",
+   "name": "Kanji",
+   "group": "special",
+   "file": "kanji_upright_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "kanji",
+   "variantLabel": "Upright"
   },
   {
    "id": "marin_1",
    "name": "Marin 1",
    "group": "special",
-   "file": "marin_1_v2.zcape",
-   "blurb": "Classic and Long flowing"
+   "file": "marin_1_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantLabel": "Blurred"
+  },
+  {
+   "id": "marin_1_zoomed",
+   "name": "Marin 1",
+   "group": "special",
+   "file": "marin_1_zoomed_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "marin_1",
+   "variantLabel": "Zoomed"
+  },
+  {
+   "id": "marin_1_upright",
+   "name": "Marin 1",
+   "group": "special",
+   "file": "marin_1_upright_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "marin_1",
+   "variantLabel": "Upright"
   },
   {
    "id": "marin_2",
    "name": "Marin 2",
    "group": "special",
-   "file": "marin_2_v2.zcape",
-   "blurb": "Classic and Long flowing"
+   "file": "marin_2_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantLabel": "Blurred"
+  },
+  {
+   "id": "marin_2_zoomed",
+   "name": "Marin 2",
+   "group": "special",
+   "file": "marin_2_zoomed_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "marin_2",
+   "variantLabel": "Zoomed"
+  },
+  {
+   "id": "marin_2_upright",
+   "name": "Marin 2",
+   "group": "special",
+   "file": "marin_2_upright_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "marin_2",
+   "variantLabel": "Upright"
   },
   {
    "id": "purple_slash",
    "name": "Purple Slash",
    "group": "special",
-   "file": "purple_slash_v2.zcape",
-   "blurb": "Classic and Long flowing"
+   "file": "purple_slash_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantLabel": "Blurred"
+  },
+  {
+   "id": "purple_slash_zoomed",
+   "name": "Purple Slash",
+   "group": "special",
+   "file": "purple_slash_zoomed_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "purple_slash",
+   "variantLabel": "Zoomed"
+  },
+  {
+   "id": "purple_slash_upright",
+   "name": "Purple Slash",
+   "group": "special",
+   "file": "purple_slash_upright_v3.zcape",
+   "blurb": "Blurred, Zoomed or Upright",
+   "variantOf": "purple_slash",
+   "variantLabel": "Upright"
   }
  ]
 }
