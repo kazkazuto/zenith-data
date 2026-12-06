@@ -292,7 +292,7 @@
   },
   {
    "id": "pirate_hoard",
-   "name": "Golden Hoard",
+   "name": "Royal Cape",
    "group": "zenith",
    "file": "pirate_hoard_v1.zcape",
    "blurb": "A gold compass star in turning rays of light",
@@ -300,20 +300,20 @@
    "unlock": "pirate"
   },
   {
-   "id": "pirate_molten",
-   "name": "Molten Gold",
+   "id": "pirate_gilded",
+   "name": "Gilded",
    "group": "zenith",
-   "file": "pirate_molten_v1.zcape",
-   "blurb": "Liquid gold flowing around the pirate token",
+   "file": "pirate_gilded_v1.zcape",
+   "blurb": "Black lacquer and art-deco gold",
    "exclusive": true,
    "unlock": "pirate"
   },
   {
-   "id": "pirate_map",
-   "name": "Treasure Map",
+   "id": "pirate_dragon",
+   "name": "Dragon Scale",
    "group": "zenith",
-   "file": "pirate_map_v1.zcape",
-   "blurb": "A route drawing itself to the X",
+   "file": "pirate_dragon_v1.zcape",
+   "blurb": "Gold scales catching the light",
    "exclusive": true,
    "unlock": "pirate"
   }
