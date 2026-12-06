@@ -289,6 +289,33 @@
    "blurb": "Blurred, Zoomed or Upright",
    "variantOf": "purple_slash",
    "variantLabel": "Upright"
+  },
+  {
+   "id": "pirate_hoard",
+   "name": "Golden Hoard",
+   "group": "zenith",
+   "file": "pirate_hoard_v1.zcape",
+   "blurb": "A gold compass star in turning rays of light",
+   "exclusive": true,
+   "unlock": "pirate"
+  },
+  {
+   "id": "pirate_molten",
+   "name": "Molten Gold",
+   "group": "zenith",
+   "file": "pirate_molten_v1.zcape",
+   "blurb": "Liquid gold flowing around the pirate token",
+   "exclusive": true,
+   "unlock": "pirate"
+  },
+  {
+   "id": "pirate_map",
+   "name": "Treasure Map",
+   "group": "zenith",
+   "file": "pirate_map_v1.zcape",
+   "blurb": "A route drawing itself to the X",
+   "exclusive": true,
+   "unlock": "pirate"
   }
  ]
 }
